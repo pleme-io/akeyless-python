@@ -218,6 +218,8 @@ from akeyless.models.create_ldap_target import CreateLdapTarget
 from akeyless.models.create_ldap_target_output import CreateLdapTargetOutput
 from akeyless.models.create_linked_target import CreateLinkedTarget
 from akeyless.models.create_linked_target_output import CreateLinkedTargetOutput
+from akeyless.models.create_mcp_secret_bearer_token import CreateMcpSecretBearerToken
+
 from akeyless.models.create_native_k8_s_target import CreateNativeK8STarget
 from akeyless.models.create_native_k8_s_target_output import CreateNativeK8STargetOutput
 from akeyless.models.create_oidc_app import CreateOidcApp
@@ -656,6 +658,8 @@ from akeyless.models.get_role import GetRole
 from akeyless.models.get_rotated_secret_value import GetRotatedSecretValue
 from akeyless.models.get_ssh_certificate import GetSSHCertificate
 from akeyless.models.get_ssh_certificate_output import GetSSHCertificateOutput
+from akeyless.models.get_scim_status import GetScimStatus
+
 from akeyless.models.get_secret_value import GetSecretValue
 from akeyless.models.get_tags import GetTags
 from akeyless.models.get_target import GetTarget
@@ -725,6 +729,10 @@ from akeyless.models.kmip_delete_server import KmipDeleteServer
 from akeyless.models.kmip_describe_client import KmipDescribeClient
 from akeyless.models.kmip_describe_server import KmipDescribeServer
 from akeyless.models.kmip_describe_server_output import KmipDescribeServerOutput
+from akeyless.models.kmip_list_cas import KmipListCAs
+from akeyless.models.kmip_list_cas_output import KmipListCAsOutput
+from akeyless.models.kmipca_list_entry import KMIPCAListEntry
+
 from akeyless.models.kmip_list_clients import KmipListClients
 from akeyless.models.kmip_move_server import KmipMoveServer
 from akeyless.models.kmip_move_server_output import KmipMoveServerOutput
@@ -784,8 +792,12 @@ from akeyless.models.migrations_config_part import MigrationsConfigPart
 from akeyless.models.mock_migration import MockMigration
 from akeyless.models.mock_payload import MockPayload
 from akeyless.models.mongo_db_target_details import MongoDBTargetDetails
+from akeyless.models.lock_item import LockItem
+
 from akeyless.models.move_objects import MoveObjects
 from akeyless.models.name import Name
+from akeyless.models.scim_status import ScimStatus
+
 from akeyless.models.native_k8s_target_details import NativeK8sTargetDetails
 from akeyless.models.next_auto_rotation_event import NextAutoRotationEvent
 from akeyless.models.noti_forwarder import NotiForwarder
@@ -1045,6 +1057,8 @@ from akeyless.models.uid_rotate_token_output import UidRotateTokenOutput
 from akeyless.models.unconfigure import Unconfigure
 from akeyless.models.universal_identity_access_rules import UniversalIdentityAccessRules
 from akeyless.models.universal_identity_details import UniversalIdentityDetails
+from akeyless.models.unlock_item import UnlockItem
+
 from akeyless.models.unwrap_token import UnwrapToken
 from akeyless.models.unwrap_token_output import UnwrapTokenOutput
 from akeyless.models.update import Update
@@ -1187,3 +1201,9 @@ from akeyless.models.windows_service import WindowsService
 from akeyless.models.windows_service_attributes import WindowsServiceAttributes
 from akeyless.models.windows_target_details import WindowsTargetDetails
 from akeyless.models.zero_ssl_target_details import ZeroSSLTargetDetails
+
+
+
+
+
+
